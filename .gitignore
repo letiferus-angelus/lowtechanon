@@ -1,0 +1,19 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python (if scripts get added later)
+__pycache__/
+*.pyc
+.venv/
+
+# Local preview artifacts
+nohup.out
+/tmp/
