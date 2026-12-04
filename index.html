@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Albuquerque Lowtechs Anonymous (ALA!)</title>
+  <meta name="description" content="A hacker event focused on technical talks and fun. Short turbo-talks, open mic, networking over drinks in Albuquerque, NM.">
+  <meta property="og:title" content="Albuquerque Lowtechs Anonymous (ALA!)">
+  <meta property="og:description" content="A hacker event focused on technical talks and fun — short turbo-talks, open mic, 25 seats, Albuquerque NM.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2304060c'/%3E%3Ctext x='5' y='23' font-family='monospace' font-size='18' fill='%233dff8b'%3E%26gt;_%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- top status bar -->
+  <div class="statusbar" role="presentation">
+    <span class="sb-left"><span class="dot"></span> ALA! // albuquerque-nm</span>
+    <span class="sb-right"><span id="clock">--:--:--</span> <span class="dim">// secure channel</span></span>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero" id="top">
+    <pre class="ascii-logo" aria-hidden="true"><span class="cy">██████╗  ██████╗ ██╗    ██╗ █████╗  ██╗
+██╔══██╗██╔════╝ ██║    ██║██╔══██╗ ██║
+██████╔╝██║      ██║ █╗ ██║███████║ ██║
+██╔═══╝ ██║      ██║███╗██║██╔══██║ ██║
+██║     ╚██████╗ ╚███╔███╔╝██║  ██║ ███████╗
+╚═╝      ╚═════╝  ╚══╝╚══╝ ╚═╝  ╚═╝ ╚══════╝</span></pre>
+
+    <h1 class="glitch" data-text="ALBUQUERQUE LOWTECHS ANONYMOUS">ALBUQUERQUE LOWTECHS ANONYMOUS</h1>
+    <p class="tagline"><span id="typed"></span><span class="cursor" aria-hidden="true">▮</span></p>
+
+    <nav class="hero-nav" aria-label="Sections">
+      <a href="#about">// about</a>
+      <a href="#format">// format</a>
+      <a href="#meetup" class="accent">// next meetup</a>
+      <a href="#contact">// contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ ABOUT ============ -->
+    <section id="about">
+      <h2><span class="prompt">$</span> whoami <span class="comment"># what is this?</span></h2>
+      <div class="term">
+        <div class="term-bar"><span class="tb-dot r"></span><span class="tb-dot y"></span><span class="tb-dot g"></span><span class="term-title">ala — about</span></div>
+        <div class="term-body">
+          <p>Albuquerque Lowtechs Anonymous is a low-key hacker meetup in Albuquerque, NM. No slides decks the size of a phone book, no corporate keynotes — just people who like taking things apart and putting them back together.</p>
+          <!-- TODO(ala): replace this paragraph with your own group manifesto / what "lowtech" means to you -->
+          <p>We keep it small on purpose: <strong class="cy">25 seats</strong>, a ticket required, and enough room for real conversation after the talks. If you build it, break it, or just want to hear how someone else broke theirs — pull up a chair.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FORMAT ============ -->
+    <section id="format">
+      <h2><span class="prompt">$</span> cat FORMAT.txt <span class="comment"># how it works</span></h2>
+      <div class="term">
+        <div class="term-bar"><span class="tb-dot r"></span><span class="tb-dot y"></span><span class="tb-dot g"></span><span class="term-title">ala — format</span></div>
+        <div class="term-body">
+          <ul class="spec-list">
+            <li><span class="key">turbo-talks</span> — short talks, <strong class="mg">5–10 minutes</strong>, on any topic. Anyone can speak; sign up when you arrive.</li>
+            <li><span class="key">open floor</span> — questions and riffing after each talk. That's the point.</li>
+            <li><span class="key">networking</span> — drinks at a real bar, not a conference hall. Talk to people.</li>
+            <li><span class="key">capacity</span> — capped at 25 so it stays a conversation, not an audience.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NEXT MEETUP ============ -->
+    <section id="meetup">
+      <h2><span class="prompt">$</span> ./next_meetup --info <span class="comment"># when &amp; where</span></h2>
+      <div class="term meetup-term">
+        <div class="term-bar"><span class="tb-dot r"></span><span class="tb-dot y"></span><span class="tb-dot g"></span><span class="term-title">ala — next_meetup</span></div>
+        <div class="term-body">
+          <dl class="kv" id="meetup-kv"><!-- rendered by js/main.js from CONFIG --></dl>
+          <p class="meetup-note" id="meetup-note"></p>
+          <a class="btn btn-mg" id="ticket-btn" href="#" target="_blank" rel="noopener">[ GET TICKETS → EVENTBRITE ]</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact">
+      <h2><span class="prompt">$</span> ./contact --help <span class="comment"># reach the organizers</span></h2>
+      <div class="term">
+        <div class="term-bar"><span class="tb-dot r"></span><span class="tb-dot y"></span><span class="tb-dot g"></span><span class="term-title">ala — contact</span></div>
+        <div class="term-body" id="contact-body"><!-- rendered by js/main.js from CONFIG --></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <pre class="ascii-divider" aria-hidden="true">════════════════════════════════════</pre>
+    <p><span class="cy">&gt;</span> lowtechanon.com // Albuquerque, New Mexico</p>
+    <p class="dim small">ALA! — a hacker event focused on technical talks and fun.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

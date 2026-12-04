@@ -1,0 +1,19 @@
+# ALA! — Caddy config for self-hosting on the Proxmox box.
+# Merge into /etc/caddy/Caddyfile if other sites exist there.
+# TLS is automatic via Let's Encrypt once DNS points here.
+
+lowtechanon.com, www.lowtechanon.com {
+    root * /var/www/lowtechanon
+    encode gzip zstd
+    file_server
+
+    header {
+        X-Content-Type-Options nosniff
+        Referrer-Policy no-referrer
+        -Server
+    }
+
+    # cache static assets aggressively; revalidate the page itself
+    @assets path /css/* /js/*
+    header @assets Cache-Control "public, max-age=604800"
+}
