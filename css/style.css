@@ -80,13 +80,11 @@ body::after { /* vignette */
   padding: 72px 16px 40px;
 }
 
-.ascii-logo {
-  font-family: var(--mono);
-  font-size: clamp(7px, 1.55vw, 17px);
-  line-height: 1.15;
-  white-space: pre;
-  overflow-x: auto;
-  max-width: 100%;
+.logo-img {
+  width: min(600px, 88vw);
+  height: auto;
+  mix-blend-mode: screen; /* pure-black bg melts into the page */
+  filter: drop-shadow(0 0 28px rgba(0, 240, 255, 0.16));
 }
 .cy { color: var(--cyan); text-shadow: 0 0 12px rgba(0, 240, 255, 0.55), 0 0 40px rgba(0, 240, 255, 0.2); }
 .mg { color: var(--magenta); text-shadow: 0 0 12px rgba(255, 45, 149, 0.55); }

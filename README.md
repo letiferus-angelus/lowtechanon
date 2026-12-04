@@ -10,6 +10,7 @@ Cyberpunk terminal theme, zero dependencies — plain HTML/CSS/JS that deploys a
 | `index.html` | Page structure (hero, about, format, next meetup, contact) |
 | `css/style.css` | All styling: CRT scanlines, glitch title, neon palette |
 | `js/main.js` | **`CONFIG` object at the top — edit event details here** + effects |
+| `img/ala-logo.png` | Hero logo (generated with Krea2 on cyberforge; black bg blends via CSS) |
 | `CNAME` | Custom domain for GitHub Pages / Cloudflare Pages |
 | `Caddyfile` | Ready-to-use Caddy config for self-hosting |
 | `deploy.sh` | One-shot deploy script for a Linux server (git pull) |
