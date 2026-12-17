@@ -29,38 +29,10 @@ python3 -m http.server 8080
 # open http://localhost:8080
 ```
 
-## Deploy options (pick one)
+## Deploy
 
-### A. GitHub Pages (zero maintenance)
-
-1. In the repo settings → **Pages** → Source: *Deploy from a branch* → `main` / `/`.
-2. The `CNAME` file makes it serve at **https://lowtechanon.com**.
-3. Point DNS at GitHub Pages: A records `185.199.108.153` … `185.199.111.153` (a CNAME for `www` works too).
-   - Behind a proxying DNS provider (e.g. Cloudflare orange cloud): keep the records proxied and set the provider's origin SSL/TLS mode to **Full**.
-4. Every push to `main` redeploys automatically (~1 min).
-
-### B. Cloudflare Pages (pairs with existing CF DNS)
-
-1. Cloudflare dashboard → Workers & Pages → **Create** → Pages → connect this repo.
-2. Build command: *(leave empty)* · Output directory: `.`
-3. Add custom domain `lowtechanon.com` in the Pages project settings — CF wires DNS automatically.
-
-### C. Self-host (Caddy + Let's Encrypt)
-
-```sh
-# on the server, as root or a user with sudo:
-sudo mkdir -p /var/www/lowtechanon && cd /var/www/lowtechanon
-git clone git@github.com:<you>/lowtechanon.git .   # or rsync from your laptop
-sudo cp Caddyfile /etc/caddy/Caddyfile             # merge if you have other sites
-sudo systemctl reload caddy
-```
-
-Caddy handles TLS automatically (needs the domain's DNS to point at this server first).
-`deploy.sh` does the git-pull + reload for future updates:
-
-```sh
-./deploy.sh   # run on the server after each push
-```
+Pushes to `main` deploy automatically via GitHub Pages; the `CNAME` file pins the
+custom domain (`lowtechanon.com`), whose DNS is managed in Cloudflare.
 
 ## Notes
 
